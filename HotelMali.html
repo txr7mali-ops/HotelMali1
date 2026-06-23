@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Mali</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    line-height:1.6;
+    color:#333;
+}
+
+header{
+    background:url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    height:100vh;
+    color:white;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:rgba(0,0,0,0.5);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    height:85vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#d4af37;
+    color:white;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:36px;
+}
+
+.rooms{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.room-card{
+    background:white;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.room-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.room-card .content{
+    padding:20px;
+}
+
+.room-card h3{
+    margin-bottom:10px;
+}
+
+.room-card p{
+    margin-bottom:15px;
+}
+
+.price{
+    color:#d4af37;
+    font-weight:bold;
+    font-size:20px;
+}
+
+.services{
+    background:#f4f4f4;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    text-align:center;
+}
+
+.service{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+}
+
+.booking{
+    background:#222;
+    color:white;
+    text-align:center;
+}
+
+.booking form{
+    max-width:600px;
+    margin:auto;
+}
+
+.booking input,
+.booking select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:5px;
+}
+
+.booking button{
+    background:#d4af37;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:40px;
+    }
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="logo">Hotel Mali</div>
+        <ul>
+            <li><a href="#rooms">rooms</a></li>
+            <li><a href="#services">services</a></li>
+            <li><a href="#booking">Booking</a></li>
+            <li><a href="#contact">contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <h1>Miresevini ne Hotel Mali</h1>
+        <p>Përjetoni rehatinë, elegancën dhe mikpritjen e klasit botëror.</p>
+        <a href="#booking" class="btn">Rezervoni qëndrimin tuaj</a>
+    </div>
+</header>
+
+<section id="rooms">
+    <h2 class="section-title">Dhomat</h2>
+
+    <div class="rooms">
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=80" alt="Standard Room">
+            <div class="content">
+                <h3>Dhome standarte</h3>
+                <p>Dhomë komode me pajisje moderne.</p>
+                <div class="price">$120 / Nata</div>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" alt="Deluxe Room">
+            <div class="content">
+                <h3>Dhomë luksoze</h3>
+                <p>Dhomë e bollshme me ambiente premium.</p>
+                <div class="price">$180 / Nata</div>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80" alt="Suite">
+            <div class="content">
+                <h3>Suitë Ekzekutive</h3>
+                <p>Suitë luksoze me pamje mahnitëse.</p>
+                <div class="price">$300 / Nata</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="services" id="services">
+    <h2 class="section-title">Sherbime Hoteli</h2>
+
+    <div class="service-grid">
+        <div class="service">
+            <h3>Wi-Fi falas</h3>
+            <p>Qasje në internet me shpejtësi të lartë në të gjithë hotelin.</p>
+        </div>
+
+        <div class="service">
+            <h3>Spa & Wellness</h3>
+            <p>Relaksohuni me trajtime spa premium.</p>
+        </div>
+
+        <div class="service">
+            <h3>Restaurant</h3>
+            <p>Shijoni darka gurme dhe kuzhinë lokale.</p>
+        </div>
+
+        <div class="service">
+            <h3>Pishinë</h3>
+            <p>Pishinë e jashtme me zonë relaksi.</p>
+        </div>
+    </div>
+</section>
+
+<section class="booking" id="booking">
+    <h2 class="section-title">Rezervoni qëndrimin tuaj</h2>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="email" placeholder="Email Address" required>
+
+        <input type="date" required>
+
+        <input type="date" required>
+
+        <select required>
+            <option value="">Select Room Type</option>
+            <option>Dhome standarte</option>
+            <option>Dhomë luksoze</option>
+            <option>Suitë Ekzekutive</option>
+        </select>
+
+        <button type="submit">Rezervoni tani</button>
+    </form>
+</section>
+
+<footer id="contact">
+    <h3>Hotel Mali</h3>
+    <p>kosovo, lipjan City</p>
+    <p>Phone: +383 (045) 458-418</p>
+    <p>Email: ermalgallopeni51@gmail.com</p>
+    <br>
+    <p>&copy; 2026 Hotel Mali. Të gjitha të drejtat e rezervuara.</p>
+</footer>
+
+</body>
+</html>
